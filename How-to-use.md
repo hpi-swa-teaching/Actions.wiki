@@ -28,3 +28,10 @@ It is possible to give one action multiple shortcuts. To delete them right click
 ## How to make shortcuts triggerable
 
 To be able to trigger the shortcuts you have to write ```AActions for: self event: evt``` in a method where keyboard events get processed. For example this could be _keyStroke:_ or _filterEvent:for:_
+
+For example:
+```
+keyStroke: evt
+
+	AActions for: self event: evt
+```
