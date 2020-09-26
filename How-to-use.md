@@ -20,7 +20,7 @@ The action can either be a symbol, a block without any parameter or a block with
 
 ## How to define shortcuts
 
-After defining the method you can open the Shortcut Browser by executing ```AActions open```. There you should find the class name you defined the method with the pragma in it on the left side and after you select it you see the names you defined in the triples. You can now right click on this items and select _Add keyboard shortcut_. After doing so there opens a Dialog where after hovering over you can press a key combination which will get displayed. This is the shortcut that will get assigned after you press ok. 
+After defining the method you can open the Shortcut Browser by executing ```AShortcutBrowser open```. There you should find the class name you defined the method with the pragma in it on the left side and after you select it you see the names you defined in the triples. You can now right click on this items and select _Add keyboard shortcut_. After doing so there opens a Dialog where after hovering over you can press a key combination which will get displayed. This is the shortcut that will get assigned after you press ok. 
 
 It is possible to give one action multiple shortcuts. To delete them right click on the item again and you can now select _Remove \<your shortcut combination\>_ to remove the shortcut.
 
