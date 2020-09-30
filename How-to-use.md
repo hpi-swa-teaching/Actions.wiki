@@ -1,18 +1,19 @@
 ## How to expose actions
 
-On the class you want to use as the one that should receive the shortcuts (e.g. a morph or a model) define on class side a method that takes no parameters and define the _wantsActions_ pragma in it. The method should return one instance of a subclass of _AActionDescription_ or a collection of these.
-
+On the class you want to use as the one that should receive the shortcuts (e.g. a morph or a model) define on class side a method that takes one parameter and define the _wantsActions_ pragma in it. The parameter exposes the methods:
+* _save:_ for saving a single Action
+* _saveActionsFrom:_ for converting a collection of collections with 3 elements to Actions and save them. The 3 elements are: {<aSymbol that represents the name of the action>, <a Symbol, a BlockClosure with zero or one parameter>, <a string that is a short description of the action>}
+* _saveActionsWithDefaultShortcutsFrom:_ like _saveActionsFrom:_ but can not only contain collections but also Associations with a _AShortcut_ as the key and a collection with 3 elements as value 
 For example:
 ```
-actions
+actions: aActions
 
-	<wantsActions>
-	^ {
-		{#changeColor . #changeColor . 'Triggers a change in color' }.
-                {#openBrowser . [Browser open] . 'Opens a browser because why not'}.
-		{#changeExtent . [:me | me extent: (200 atRandom)@(200 atRandom)] . 'A stub action'}.
-		
-	} collect: [:each | AAction from: each]
+	<wantsActions> 
+	AActions saveActionsWithDefaultShortcutsFrom:  {  
+		(AShortcut modifier: $c) -> {#changeColor . #changeColor . 'Triggers a change in color' }.
+		{#changeExtent . [:me | me extent: (200 atRandom max: 20)@(200 atRandom max: 20)] . 'A stub action'}.
+		{#openBrowser . [Browser open] . 'Opens a browser because why not'}
+	}
 ```
 
 The From method requires a triple: a name, an action to be executed using a shortcut, and a description of what the action does.
