@@ -3,7 +3,8 @@
 On the class you want to use as the one that should receive the shortcuts (e.g. a morph or a model) define on class side a method that takes one parameter and define the _wantsActions_ pragma in it. The parameter exposes the methods:
 * _save:_ for saving a single Action
 * _saveActionsFrom:_ for converting a collection of collections with 3 elements to Actions and save them. The 3 elements are: {\<aSymbol that represents the name of the action\>, \<a Symbol that gets performed on the object | a BlockClosure with zero parameters | a BlockClosure with one parameter. The parameter is the Object.\>, \<a string that is a short description of the action\>}.
-* _saveActionsWithDefaultShortcutsFrom:_ like _saveActionsFrom:_ but can not only contain collections but also Associations with a _AShortcut_ as the key and a collection with 3 elements as value 
+* _saveActionsWithDefaultShortcutsFrom:_ like _saveActionsFrom:_ but can not only contain collections but also Associations with a _AShortcut_ as the key and a collection with 3 elements as value. AShortcut can be created with _onlyKey:_ (only press the key to trigger it), _modifier:_ (press, depending on your platform, command or control + a key), _modifierShift:_ (press, depending on your platform, command or control + shift + a key)
+
 For example:
 ```
 actions: aActions
