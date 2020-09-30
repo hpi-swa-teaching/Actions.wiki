@@ -17,8 +17,7 @@ actions: aActions
 	}
 ```
 
-The From method requires a triple: a name, an action to be executed using a shortcut, and a description of what the action does.
-The action can either be a symbol, a block without any parameter or a block with one parameter. In the first case the symbol will get performed on the receiving object (e.g. the morph) and in the last case the parameter for executing the block will be the object too.
+If your recompile the method later on after changing something the changes will get applied automatically. So if you for example change the description or the symbol|block you can observe the changes directly (e.g. by triggering the assigned shortcut). Only if you change the name of an Action there is some change as this will not get interpreted as renaming but deleting the old action and creating a new one.
 
 ## How to define shortcuts
 
