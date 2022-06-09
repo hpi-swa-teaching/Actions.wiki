@@ -49,6 +49,3 @@ The `subject` contains a succinct description of the change:
 
 `scope` is some kind of a tag denoting the most affected classes, e.g. `[AActions|AShortutBrowser]`
 
-### Body message
-
-Just as in the subject, use the imperative, present tense: "change" not "changed" nor "changes". The body should include the motivation for the change and contrast this with previous behaviour.
