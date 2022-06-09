@@ -26,8 +26,6 @@ Towards a structured commit history we agree on following commit message guideli
 <type>: <subject> in [<scope>]
 ```
 
-### Header message
-
 The `type` field should be one of following:
 
 | Tag        |Description |
