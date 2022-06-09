@@ -1,9 +1,13 @@
 ## Branch naming
 
-Branches are named using the following template: <feat/fix>/\<issueNr>-\<short>-\<description>-\<or>-\<title>. <feat/fix> is used to indicate whether the branch is about a new feature or fixing a bug (should be consistent with the labels of the issue). Example: feat/38-prevent-duplicates.
+Branches are named using the following template: 
+```
+<feat/fix>/<issueNr>-<short>-<description>
+``` 
+<feat/fix> is used to indicate whether the branch is about a new feature or fixing a bug (should be consistent with the labels of the issue). Example: feat/38-prevent-duplicates.
 
 Some notes on the matter:
-* Be careful with capitalization in the prefix before the / due to the way branches are stored in Git. This [post](https://stackoverflow.com/a/15372154) provides a nice explanation on Git's way to store branches explaining potential problems when capitalizing the branch prefix differently.
+* Be careful with capitalization in the prefix before the / due to the way branches are stored in Git.
 
 ## Commit Messages
 
