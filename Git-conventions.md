@@ -23,15 +23,10 @@ Example: feat/38/prevent-duplicates.
 Towards a structured commit history we agree on following commit message guideline:
 
 ```
-<type>: [<scope>] <subject> {body}
+<type>: <subject> in [<scope>]
 ```
 
 ### Header message
-
-The `subject` contains a succinct description of the change:
-- use the imperative, present tens
-- Capitalize the first letter
-- Do not use a period at the end
 
 The `type` field should be one of following:
 
@@ -47,6 +42,10 @@ The `type` field should be one of following:
 | **ci**     | Changes regarding CI/CD configuration or setup |
 | **style**  | Changes that do not affect the semantic of the code (white-spaces, indents, formatting, semi-colons, etc) |
 
+The `subject` contains a succinct description of the change:
+- use the imperative, present tens
+- Capitalize the first letter
+- Do not use a period at the end
 
 `scope` is some kind of a tag denoting the most affected classes, e.g. `[AActions|AShortutBrowser]`
 
