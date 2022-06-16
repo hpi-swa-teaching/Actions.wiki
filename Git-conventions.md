@@ -59,4 +59,5 @@ Example for name:
 ```
 testIsNotAnAdultIfAgeLessThan18
 testFailToWithdrawMoneyIfAccountIsInvalid
+testStudentIsNotAdmittedIfMandatoryFieldsAreMissing
 ```
