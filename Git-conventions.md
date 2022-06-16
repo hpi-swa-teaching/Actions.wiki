@@ -47,3 +47,16 @@ The `subject` contains a succinct description of the change:
 
 `scope` is some kind of a tag denoting the most affected classes, e.g. `[AActions|AShortutBrowser]`
 
+## Tests
+
+Towards a structured overview for unit tests we set up following naming conventions:
+
+```
+<test> <Feature being tested>
+```
+
+Example for name:
+```
+testIsNotAnAdultIfAgeLessThan18
+testFailToWithdrawMoneyIfAccountIsInvalid
+```
