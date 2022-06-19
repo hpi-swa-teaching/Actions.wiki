@@ -30,34 +30,19 @@ The `type` field should be one of following:
 
 | Tag        |Description |
 | ---------- | ----------- |
-| **add**    | An interface, class, function or whatever has been extended. (Other guidelines might use **feat** here, which is not necessarily applicable to *"low-level commits"*.) |
-| **feat**   | Finishing a working version of some feature |
-| **fix**    | Denotes obviously ... a bug fix |
-| **ref**    | Code parts have been refactored without changing the external API (no features, no fixes); NOTE:  [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) favours **refactor** instead. |
-| **ui**     | Changes only affecting the UI. Does not fit in here perfectly but I do like the emoji for that use case ;) |
-| **doc**    | Only documentation |
-| **test**   | Adding or correcting test cases |
-| **ci**     | Changes regarding CI/CD configuration or setup |
-| **style**  | Changes that do not affect the semantic of the code (white-spaces, indents, formatting, semi-colons, etc) |
+| **ADD**    | An interface, class, function or whatever has been extended. (Other guidelines might use **feat** here, which is not necessarily applicable to *"low-level commits"*.) |
+| **FEAT**   | Finishing a working version of some feature |
+| **FIX**    | Denotes obviously ... a bug fix |
+| **REF**    | Code parts have been refactored without changing the external API (no features, no fixes); NOTE:  [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) favours **refactor** instead. |
+| **UI**     | Changes only affecting the UI. Does not fit in here perfectly but I do like the emoji for that use case ;) |
+| **DOC**    | Only documentation |
+| **TEST**   | Adding or correcting test cases |
+| **CI**     | Changes regarding CI/CD configuration or setup |
+| **STYLE**  | Changes that do not affect the semantic of the code (white-spaces, indents, formatting, semi-colons, etc) |
 
 The `subject` contains a succinct description of the change:
 - use the imperative, present tens
-- Capitalize the first letter
+- Capitalize the type
 - Do not use a period at the end
 
 `scope` is some kind of a tag denoting the most affected classes, e.g. `[AActions|AShortutBrowser]`
-
-## Tests
-
-Towards a structured overview for unit tests we set up following naming conventions:
-
-```
-<test> <Feature being tested>
-```
-
-Example for name:
-```
-testIsNotAnAdultIfAgeLessThan18
-testFailToWithdrawMoneyIfAccountIsInvalid
-testStudentIsNotAdmittedIfMandatoryFieldsAreMissing
-```
