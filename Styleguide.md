@@ -33,7 +33,7 @@ methodResult isDictionary
 
 Important rules that you should keep in mind and especially check are underlined.
 
-1. <ins>Choose names that are **descriptive**</ins>
+1. Choose names that are **descriptive**
     - **timeOfDay**, not tod
     - **milliseconds**, not millis
 2. Capitalize class names
