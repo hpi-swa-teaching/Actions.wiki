@@ -31,8 +31,6 @@ methodResult isDictionary
 
 ## Naming
 
-Important rules that you should keep in mind and especially check are underlined.
-
 1. Choose names that are **descriptive**
     - **timeOfDay**, not tod
     - **milliseconds**, not millis
