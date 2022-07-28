@@ -12,7 +12,7 @@ actions
 
 	^{   
 		{'Remove' . #removeItem . 'Removes the currently selected item'}.
-		{'Add line' . #addSeparator . 'Adds a seperator/line'. $a . #cmdPressed}.
+		{'Add line' . #addSeparator . 'Adds a seperator/line'}.
 	}collect: [:each | AAction createActions: each]
 ```
 
@@ -24,7 +24,10 @@ After defining the method you can open the Shortcut Browser by executing ```ASho
 
 It is possible to give one action multiple shortcuts. To delete them right click on the item again and you can now select _Remove \<your shortcut combination\>_ to remove the shortcut.
 
-## How to define default actions
+## How to define default shortcut
+
+
+To define a default shortcut extend the triple of the _actions_ method to a quintuple an add the key combination at the new free spaces. 
 
 ## How to define global actions
 
