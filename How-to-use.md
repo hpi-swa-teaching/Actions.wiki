@@ -28,8 +28,41 @@ It is possible to give one action multiple shortcuts. To delete them right click
 
 
 To define a default shortcut extend the triple of the _actions_ method to a quintuple an add the key combination at the new free spaces. 
+```
+actions
+
+	<wantsActions>
+
+	^{   
+		{'Add line' . #addSeparator . 'Adds a seperator/line'. $a . #cmdPressed}.
+		{'Remove' . #removeItem . 'Removes the currently selected item'. $r . #cmdPressed}.
+	}collect: [:each | AAction createActions: each]
+```
 
 ## How to define global actions
+
+Global actions are define by a triple or a quintuple in the _AGlobalActions_ class. The triple/quintuple is structured in the same way as for normal actions. 
+```
+globalActions
+
+	^{   
+		{'Move up' . #moveUp . 'Moves the currently selected items above the items over it' . $p . #cmdPressed }.
+		{'Move Down' . #moveDown . 'Moves the currently selected items under the items under it' }.
+	}collect: [:each | AGlobalAction createActions: each]
+	
+```
+Next we define a class side method in the class, where we want to use the global actions. In the method we define the _wantsActions_ pragma an list all actions from the globalActions method of the _AGlobalActions_ class which we want to use in the chosen class.
+
+```
+globalActions
+
+	<wantsActions>
+
+	^{   
+		{'Move up' . #moveUp}.
+	}collect: [:each | AGlobalAction from: each in: self]
+```
+
 
 ## How to make shortcuts triggerable
 
