@@ -18,27 +18,6 @@ actions
 
 If your recompile the method later on after changing something the changes will get applied automatically. So if you for example change the description or the symbol block you can observe the changes directly (e.g. by triggering the assigned shortcut). Only if you change the name of an Action there is some change as this will not get interpreted as renaming but deleting the old action and creating a new one.
 
-## How to define shortcuts
-
-After defining the method you can open the Shortcut Browser by executing ```AShortcutBrowser open```. There you should find the class name you defined the method with the pragma in it on the left side and after you select it you see the names you defined in the triples/quintuples. You can now right click on this items and select _Add keyboard shortcut_. After doing so there opens a Dialog where after hovering over you can press a key combination which will get displayed. This is the shortcut that will get assigned after you press ok. 
-
-It is possible to give one action multiple shortcuts. To delete them right click on the item again and you can now select _Remove \<your shortcut combination\>_ to remove the shortcut.
-
-## How to define default shortcut
-
-
-To define a default shortcut extend the triple of the _actions_ method to a quintuple an add the key combination at the new free spaces. 
-```
-actions
-
-	<wantsActions>
-
-	^{   
-		{'Add line' . #addSeparator . 'Adds a seperator/line'. $a . #cmdPressed}.
-		{'Remove' . #removeItem . 'Removes the currently selected item'. $r . #cmdPressed}.
-	}collect: [:each | AAction createActions: each]
-```
-
 ## How to define global actions
 
 Global actions are define by a triple or a quintuple in the _AGlobalActions_ class. The triple/quintuple is structured in the same way as for normal actions. 
@@ -61,6 +40,28 @@ globalActions
 	^{   
 		{'Move up' . #moveUp}.
 	}collect: [:each | AGlobalAction from: each in: self]
+```
+
+
+## How to define shortcuts
+
+After defining the method you can open the Shortcut Browser by executing ```AShortcutBrowser open```. There you should find the class name you defined the method with the pragma in it on the left side and after you select it you see the names you defined in the triples/quintuples. You can now right click on this items and select _Add keyboard shortcut_. After doing so there opens a Dialog where after hovering over you can press a key combination which will get displayed. This is the shortcut that will get assigned after you press ok. 
+
+It is possible to give one action multiple shortcuts. To delete them right click on the item again and you can now select _Remove \<your shortcut combination\>_ to remove the shortcut.
+
+## How to define default shortcut
+
+
+To define a default shortcut extend the triple of the _actions_ method to a quintuple an add the key combination at the new free spaces. 
+```
+actions
+
+	<wantsActions>
+
+	^{   
+		{'Add line' . #addSeparator . 'Adds a seperator/line'. $a . #cmdPressed}.
+		{'Remove' . #removeItem . 'Removes the currently selected item'. $r . #cmdPressed}.
+	}collect: [:each | AAction createActions: each]
 ```
 
 
