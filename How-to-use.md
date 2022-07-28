@@ -11,7 +11,7 @@ actions
 	<wantsActions>
 
 	^{   
-		{'Move Down' . #moveDown . 'Moves the currently selected items under the items under it' }.
+		{'Remove' . #removeItem . 'Removes the currently selected item'}.
 		{'Add line' . #addSeparator . 'Adds a seperator/line'. $a . #cmdPressed}.
 	}collect: [:each | AAction createActions: each]
 ```
