@@ -65,6 +65,7 @@ actions
 	}collect: [:each | AAction createActions: each]
 ```
 
+To reset all actions of a class to the default shortcut press the reset all button of the shortcut Browser. If an action has no assigned shortcut, the reset all button will delete all assigned shortcuts.
 
 ## How to make shortcuts triggerable
 
