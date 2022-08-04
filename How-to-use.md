@@ -30,7 +30,7 @@ globalActions
 	}collect: [:each | AGlobalAction createActions: each]
 	
 ```
-Next we define a class side method in the class, where we want to use the global actions. In the method we define the _wantsActions_ pragma an list all actions from the globalActions method of the _AGlobalActions_ class which we want to use in the chosen class.
+Next we define a class side method in the class, where we want to use the global actions. In the method we define the _wantsActions_ pragma and list all actions from the globalActions method of the _AGlobalActions_ class which we want to use in the chosen class.
 
 ```
 globalActions
@@ -45,9 +45,10 @@ globalActions
 
 ## How to define shortcuts
 
-After defining the method you can open the Shortcut Browser by executing ```AShortcutBrowser open```. There you should find the class name you defined the method with the pragma in it on the left side and after you select it you see the names you defined in the triples/quintuples. You can now right click on this items and select _Add keyboard shortcut_. After doing so there opens a Dialog where after hovering over you can press a key combination which will get displayed. This is the shortcut that will get assigned after you press ok. 
+After defining the method you can open the Shortcut Browser by executing ```AShortcutBrowser open```. On the left side you should find the class name of the class where you defined the method with the pragma. After you select the class, you will see the names of the actions you defined in the triples/quintuples. You can now right click on these items and select _Add keyboard shortcut_. After that a Dialog will open in which, after hovering over it, you can press a key combination that will appear. This is the shortcut that will be assigned after you press ok. 
 
-It is possible to give one action multiple shortcuts. To delete them right click on the item again and you can now select _Remove \<your shortcut combination\>_ to remove the shortcut.
+It is possible to assign multiple shortcuts to an action. To delete them, right click the item again and you can now select _Remove \<your shortcut combination\>_ to remove the shortcut.
+
 
 ## How to define default shortcut
 
