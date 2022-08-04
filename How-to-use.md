@@ -16,7 +16,7 @@ actions
 	}collect: [:each | AAction createActions: each]
 ```
 
-If your recompile the method later on after changing something the changes will get applied automatically. So if you for example change the description or the symbol block you can observe the changes directly (e.g. by triggering the assigned shortcut). Only if you change the name of an Action there is some change as this will not get interpreted as renaming but deleting the old action and creating a new one.
+If your recompile the method later on after changing something the changes will get applied automatically. So if you for example change the description or the symbol block you can observe the changes directly (e.g. by triggering the assigned shortcut). Only if you change the name of an Action, you need to reset the actions or change the shortcut to see the change.
 
 ## How to define global actions
 
